@@ -10,15 +10,15 @@ const Home = () => {
   const [heroImageIndex, setHeroImageIndex] = useState(0);
 
   const salonImages = [
-    "https://images.unsplash.com/photo-1593702295094-28258349365f?auto=format&fit=crop&q=80&w=1200",
-    "https://images.unsplash.com/photo-1512690196252-7516b7d58f26?auto=format&fit=crop&q=80&w=1200",
+    "https://images.unsplash.com/photo-1536520002442-39764a41e987?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+    "https://images.unsplash.com/photo-1516470930795-6ba2564824aa?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGJhcmJlciUyMHNob3B8ZW58MHx8MHx8fDA%3D",
     "https://images.unsplash.com/photo-1532710093739-9470acff878f?auto=format&fit=crop&q=80&w=1200",
-    "https://images.unsplash.com/photo-1521444470829-0c3b03769a5b?auto=format&fit=crop&q=80&w=1200",
+    "https://images.unsplash.com/photo-1599234108550-cca636667571?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTk0fHxiYXJiZXIlMjBzaG9wfGVufDB8fDB8fHww",
     "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&q=80&w=1200",
-    "https://images.unsplash.com/photo-1621605815841-2dddb7a69e3d?auto=format&fit=crop&q=80&w=1200",
+    "https://images.unsplash.com/photo-1517832606299-7ae9b720a186?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGJhcmJlciUyMHNob3B8ZW58MHx8MHx8fDA%3D",
     "https://images.unsplash.com/photo-1605497788044-5a32c7078486?auto=format&fit=crop&q=80&w=1200",
     "https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&q=80&w=1200",
-    "https://images.unsplash.com/photo-1592647425447-18109934e233?auto=format&fit=crop&q=80&w=1200",
+    "https://images.unsplash.com/photo-1621607512022-6aecc4fed814?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fGJhcmJlciUyMHNob3B8ZW58MHx8MHx8fDA%3D",
     "https://images.unsplash.com/photo-1590540179852-2110a54f813a?auto=format&fit=crop&q=80&w=1200"
   ];
 
@@ -42,9 +42,9 @@ const Home = () => {
         
         if (servicesArray.length === 0) {
           setServices([
-            { id: '1', name: 'Signature Haircut', description: 'Precise fading and styling tailored to your face shape.', price: 45, duration: 45, photoURL: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=800' },
-            { id: '3', name: 'Premium Headwash', description: 'Relaxing scalp massage and premium deep conditioning treatment.', price: 25, duration: 20, photoURL: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=800' },
-            { id: '4', name: 'Hair Coloring', description: 'Professional hair coloring using premium products for a stylish modern look.', price: 55, duration: 60, photoURL: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=800' }
+            { id: '1', name: 'Signature Haircut', description: 'Precise fading and styling tailored to your face shape.', price: 45, duration: 45, photoURL: 'https://images.unsplash.com/photo-1730164530106-a052510750df?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzB8fHNpZ25hdHVyZSUyMGhhaXJlY3V0fGVufDB8fDB8fHww' },
+            { id: '3', name: 'Premium Headwash', description: 'Relaxing scalp massage and premium deep conditioning treatment.', price: 25, duration: 20, photoURL: 'https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fFByZW1pdW0lMjBIZWFkd2FzaHxlbnwwfHwwfHx8MA%3D%3D' },
+            { id: '4', name: 'Hair Coloring', description: 'Professional hair coloring using premium products for a stylish modern look.', price: 55, duration: 60, photoURL: 'https://images.unsplash.com/photo-1707979577466-2d6109c68a45?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fEhhaXIlMjBDb2xvcmluZ3xlbnwwfHwwfHx8MA%3D%3D' }
           ]);
         } else {
           // Filter to only show the 3 featured services on home page
@@ -56,9 +56,9 @@ const Home = () => {
         console.error("Error fetching services:", error);
         // Fallback to mock data on error
         setServices([
-          { id: '1', name: 'Signature Haircut', description: 'Precise fading and styling tailored to your face shape.', price: 45, duration: 45, photoURL: 'https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&q=80&w=800' },
-          { id: '3', name: 'Premium Headwash', description: 'Relaxing scalp massage and premium deep conditioning treatment.', price: 25, duration: 20, photoURL: 'https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&q=80&w=800' },
-          { id: '4', name: 'Hair Coloring', description: 'Professional hair coloring using premium products for a stylish modern look.', price: 55, duration: 60, photoURL: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&q=80&w=800' }
+          { id: '1', name: 'Signature Haircut', description: 'Precise fading and styling tailored to your face shape.', price: 45, duration: 45, photoURL: 'https://images.unsplash.com/photo-1730164530106-a052510750df?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzB8fHNpZ25hdHVyZSUyMGhhaXJlY3V0fGVufDB8fDB8fHww' },
+          { id: '3', name: 'Premium Headwash', description: 'Relaxing scalp massage and premium deep conditioning treatment.', price: 25, duration: 20, photoURL: 'https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fFByZW1pdW0lMjBIZWFkd2FzaHxlbnwwfHwwfHx8MA%3D%3D' },
+          { id: '4', name: 'Hair Coloring', description: 'Professional hair coloring using premium products for a stylish modern look.', price: 55, duration: 60, photoURL: 'https://images.unsplash.com/photo-1707979577466-2d6109c68a45?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fEhhaXIlMjBDb2xvcmluZ3xlbnwwfHwwfHx8MA%3D%3D' }
         ]);
       } finally {
         setLoading(false);
